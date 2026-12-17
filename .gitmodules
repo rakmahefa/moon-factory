@@ -1,0 +1,6 @@
+[submodule "external/ndsrecomp"]
+	path = external/ndsrecomp
+	url = https://github.com/birabittoh/ndsrecomp.git
+[submodule "external/recomp-ui"]
+	path = external/recomp-ui
+	url = https://github.com/RetroPortingToolKit/recomp-ui.git

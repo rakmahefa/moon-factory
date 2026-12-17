@@ -1,0 +1,32 @@
+# Rune Factory 3 — curated game metadata, not generated data.
+# tools/rf3_extract.py writes this file once; edit it freely afterwards.
+
+[game]
+name       = "Rune Factory 3"
+region     = "USA"
+title      = "RUNEFACTORY3"
+game_code  = "BRFE"
+maker_code = "E9"
+rom_sha1   = "121b5dfdde869e828f9dfbb2f139e970bf25a8b8"
+rom_size   = 134217728
+rom_path   = "rom/rf3-usa.nds"
+
+[recomp]
+# Bank names must keep ndsrecomp's runner globs happy:
+#   body files     <name>_[0-9][0-9].c
+#   dispatch files <name>_dispatch.c
+# and must contain _arm9_ or _arm7_ so the runner infers the CPU.
+bank_prefix_arm9 = "rf3_arm9"
+bank_prefix_arm7 = "rf3_arm7"
+overlay_bank     = "rf3_arm9_ov"
+
+[records]
+heal          = "records/heal/functions.jsonl"
+needs_review  = "records/heal/needs_review.jsonl"
+hooks         = "records/hooks/catalog.jsonl"
+
+[bios]
+# Retail BIOS dumps are user-supplied and never committed.
+arm9 = "bios/bios9.bin"
+arm7 = "bios/bios7.bin"
+firmware = "bios/firmware.bin"

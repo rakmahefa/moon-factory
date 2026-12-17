@@ -1,0 +1,39 @@
+# Build output
+/build/
+/.cache/
+/compile_commands.json
+
+# ROMs, BIOS/firmware dumps and saves are never tracked.
+/rom/*
+!/rom/.gitkeep
+*.nds
+*.srl
+*.gba
+*.bin
+!config/**/*.bin
+!tests/fixtures/**/*.bin
+*.sav
+*.dsv
+*.srm
+firmware.bin
+bios*.bin
+
+# Generated recompiled banks and extraction artefacts contain ROM-derived code.
+/build/
+/generated/banks/
+/generated/rf3/
+/generated/hooks/
+/records/heal/builds/
+/records/heal/*.log
+/records/heal/runtime/
+*.log
+
+# Editor / OS noise
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
+
+# Local ROM path override
+/rom.cfg
